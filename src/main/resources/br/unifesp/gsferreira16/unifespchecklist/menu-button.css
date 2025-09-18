@@ -1,0 +1,7 @@
+.menu-chosen {
+    -fx-background-color: #f5de66;
+}
+
+.menu-not-chosen {
+    -fx-background-color: #dddddd;
+}

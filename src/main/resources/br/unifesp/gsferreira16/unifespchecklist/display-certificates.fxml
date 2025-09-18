@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/19.0.2" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.unifesp.gsferreira16.unifespchecklist.DisplayCertificatesController">
+   <children>
+      <VBox fx:id="displayVBox" alignment="TOP_CENTER" layoutX="-1.0" layoutY="-1.0" prefHeight="400.0" prefWidth="600.0">
+         <children>
+            <Label text="Visualizar Certificados">
+               <font>
+                  <Font size="24.0" />
+               </font>
+            </Label>
+            <ScrollPane hbarPolicy="ALWAYS" prefHeight="367.0" prefWidth="605.0" vbarPolicy="ALWAYS">
+               <content>
+                  <VBox prefHeight="427.0" prefWidth="638.0" />
+               </content>
+            </ScrollPane>
+         </children></VBox>
+   </children>
+</AnchorPane>

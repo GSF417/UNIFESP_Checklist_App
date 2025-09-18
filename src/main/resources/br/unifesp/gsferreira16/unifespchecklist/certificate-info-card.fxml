@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+
+<HBox fx:id="classInfoHBox" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="64.0" prefWidth="946.0" spacing="10.0" style="-fx-border-style: solid inside;" xmlns="http://javafx.com/javafx/19.0.2" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.unifesp.gsferreira16.unifespchecklist.CertificateInfoCardController">
+   <children>
+      <Label fx:id="nameLabel" maxWidth="1.7976931348623157E308" text="Nome" textOverrun="WORD_ELLIPSIS" wrapText="true" HBox.hgrow="ALWAYS" />
+      <Label fx:id="timeLabel" maxWidth="1.7976931348623157E308" text="Carga horária total" textOverrun="WORD_ELLIPSIS" wrapText="true" HBox.hgrow="ALWAYS" />
+      <Label fx:id="semesterLabel" maxWidth="1.7976931348623157E308" text="Termo" textOverrun="WORD_ELLIPSIS" wrapText="true" HBox.hgrow="ALWAYS" />
+      <Label fx:id="typeLabel" layoutX="11.0" layoutY="34.0" maxWidth="1.7976931348623157E308" text="Eixo" textOverrun="WORD_ELLIPSIS" wrapText="true" HBox.hgrow="ALWAYS" />
+      <JFXButton fx:id="removeButton" onAction="#removeThisCertificate" style="-fx-border-style: solid inside;" text="Remover">
+         <HBox.margin>
+            <Insets right="10.0" />
+         </HBox.margin></JFXButton>
+   </children>
+</HBox>

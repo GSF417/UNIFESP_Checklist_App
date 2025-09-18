@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<HBox fx:id="classInfoHBox" alignment="CENTER" prefHeight="64.0" spacing="10.0" style="-fx-border-style: solid inside;" xmlns="http://javafx.com/javafx/19.0.2" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.unifesp.gsferreira16.unifespchecklist.ClassInfoCardController">
+   <children>
+      <Label fx:id="nameLabel" maxWidth="500.0" minHeight="64.0" minWidth="500.0" prefWidth="500.0" text="Nome" textOverrun="LEADING_WORD_ELLIPSIS" wrapText="true" HBox.hgrow="ALWAYS">
+         <font>
+            <Font size="20.0" />
+         </font></Label>
+      <Label fx:id="codeLabel" maxWidth="200.0" minHeight="64.0" minWidth="200.0" text="Código" textOverrun="LEADING_WORD_ELLIPSIS" wrapText="true" HBox.hgrow="ALWAYS">
+         <font>
+            <Font size="20.0" />
+         </font></Label>
+      <Label fx:id="prereqsLabel" maxWidth="200.0" minHeight="64.0" minWidth="200.0" text="Pré-requisitos" textOverrun="LEADING_WORD_ELLIPSIS" wrapText="true" HBox.hgrow="ALWAYS">
+         <font>
+            <Font size="20.0" />
+         </font></Label>
+      <Label fx:id="totalTimeLabel" maxWidth="200.0" minHeight="64.0" minWidth="200.0" text="Carga horária total" textOverrun="LEADING_WORD_ELLIPSIS" wrapText="true" HBox.hgrow="ALWAYS">
+         <font>
+            <Font size="20.0" />
+         </font></Label>
+      <Label fx:id="extensionTimeLabel" maxWidth="200.0" minHeight="64.0" minWidth="200.0" text="Carga horária extensionista" textOverrun="LEADING_WORD_ELLIPSIS" wrapText="true" HBox.hgrow="ALWAYS">
+         <font>
+            <Font size="20.0" />
+         </font></Label>
+      <Label fx:id="statusLabel" layoutX="11.0" layoutY="34.0" maxWidth="200.0" minHeight="64.0" minWidth="200.0" prefHeight="64.0" prefWidth="157.0" text="Status" textOverrun="LEADING_WORD_ELLIPSIS" wrapText="true">
+         <font>
+            <Font size="20.0" />
+         </font></Label>
+   </children>
+</HBox>

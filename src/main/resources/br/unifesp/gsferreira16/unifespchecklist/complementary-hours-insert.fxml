@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane" minHeight="0.0" minWidth="0.0" xmlns="http://javafx.com/javafx/19.0.2" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.unifesp.gsferreira16.unifespchecklist.ComplementaryHoursInsertionController">
+   <children>
+      <HBox fx:id="hBoxRootPane" alignment="TOP_CENTER" minHeight="0.0" minWidth="0.0" spacing="20.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+         <children>
+            <VBox alignment="TOP_CENTER" minHeight="0.0" minWidth="0.0" spacing="2.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label fx:id="titleLabel" text="Horas Complementares">
+                     <font>
+                        <Font name="System Bold" size="20.0" />
+                     </font>
+                  </Label>
+                  <VBox alignment="TOP_CENTER" prefHeight="50.0" prefWidth="100.0" spacing="10.0">
+                     <children>
+                        <Label fx:id="certNameLabel" text="Nome do Certificado">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="certificateNameField" maxWidth="250.0" minWidth="150.0" prefWidth="250.0" />
+                     </children>
+                  </VBox>
+                  <VBox alignment="TOP_CENTER" prefHeight="50.0" prefWidth="100.0" spacing="10.0">
+                     <children>
+                        <Label fx:id="hoursInsertLabel" text="Horas">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="certificateHoursField" maxWidth="75.0" prefHeight="50.0" prefWidth="75.0" />
+                        <Label fx:id="hoursAlertLabel" textFill="RED" />
+                     </children>
+                  </VBox>
+                  <VBox alignment="TOP_CENTER" prefHeight="50.0" prefWidth="100.0" spacing="10.0">
+                     <children>
+                        <Label fx:id="semesterInsertLabel" text="Termo">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="semestersField" maxWidth="75.0" prefHeight="50.0" prefWidth="75.0" />
+                        <Label fx:id="semesterAlertLabel" textFill="RED" />
+                     </children>
+                  </VBox>
+                  <VBox alignment="TOP_CENTER" prefHeight="50.0" prefWidth="100.0" spacing="10.0">
+                     <children>
+                        <Label fx:id="typesChoiceBoxLabel" text="Eixo">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <ChoiceBox fx:id="certificateTypeBox" prefWidth="150.0" />
+                        <Label fx:id="typeAlertLabel" textFill="RED" />
+                     </children>
+                  </VBox>
+                  <JFXButton fx:id="insertButton" alignment="TOP_CENTER" onAction="#insertComplementaryHours" text="Adicionar">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </JFXButton>
+                  <Label fx:id="userAlertLabel" textFill="RED" wrapText="true" />
+               </children>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin>
+            </VBox>
+            <ScrollPane fx:id="vBoxScrollPane" prefHeight="397.0" prefWidth="262.0" HBox.hgrow="ALWAYS">
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin>
+               <content>
+                  <VBox fx:id="typesVBox" minHeight="0.0" minWidth="0.0" prefHeight="454.0" prefWidth="238.0" spacing="10.0">
+                     <children>
+                        <Label fx:id="typesListLabel" text="Eixos">
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+               </content>
+            </ScrollPane>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

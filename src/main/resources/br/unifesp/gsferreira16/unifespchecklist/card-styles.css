@@ -1,0 +1,11 @@
+.approved {
+    -fx-background-color: #92d1a9;
+}
+
+.ready {
+    -fx-background-color: #fbfca8;
+}
+
+.missing {
+    -fx-background-color: #ef8484;
+}

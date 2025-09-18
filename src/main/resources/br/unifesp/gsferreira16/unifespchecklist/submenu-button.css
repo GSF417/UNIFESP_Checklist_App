@@ -1,0 +1,7 @@
+.submenu-chosen {
+    -fx-background-color: #a7d8f9;
+}
+
+.submenu-not-chosen {
+    -fx-background-color: #eeeeee;
+}

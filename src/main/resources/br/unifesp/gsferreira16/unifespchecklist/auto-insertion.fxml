@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootAnchorPane" prefHeight="520.0" prefWidth="796.0" xmlns="http://javafx.com/javafx/19.0.2" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.unifesp.gsferreira16.unifespchecklist.InsertionController">
+   <children>
+      <BorderPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="10.0">
+         <center>
+            <Pane fx:id="screenPane" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="0.0" minWidth="0.0" BorderPane.alignment="CENTER">
+               <children>
+                  <AnchorPane fx:id="historyAutomatic" prefHeight="500.0" prefWidth="618.0">
+                     <children>
+                        <VBox alignment="TOP_CENTER" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="10.0">
+                           <children>
+                              <Label fx:id="titleLabel" text="Inserção Automática Histórico">
+                                 <font>
+                                    <Font name="System Bold" size="20.0" />
+                                 </font>
+                              </Label>
+                              <AnchorPane VBox.vgrow="ALWAYS">
+                                 <children>
+                                    <Label fx:id="alertLabel" alignment="CENTER" layoutX="253.0" layoutY="241.0" textAlignment="CENTER" AnchorPane.bottomAnchor="21.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+                                       <font>
+                                          <Font size="20.0" />
+                                       </font>
+                                    </Label>
+                                    <CheckBox fx:id="professorModeCheckBox" layoutX="383.0" layoutY="184.0" mnemonicParsing="false" onAction="#changeHistoryExtractor" prefHeight="144.0" prefWidth="201.0" selected="true" text="Modo Professor" AnchorPane.bottomAnchor="78.0" AnchorPane.rightAnchor="14.0" AnchorPane.topAnchor="184.0">
+                                       <font>
+                                          <Font size="20.0" />
+                                       </font>
+                                    </CheckBox>
+                                 </children>
+                              </AnchorPane>
+                              <JFXButton fx:id="loadFileButton" onAction="#loadFile" text="Carregar Histórico">
+                                 <font>
+                                    <Font size="20.0" />
+                                 </font>
+                              </JFXButton>
+                           </children>
+                        </VBox>
+                     </children>
+                  </AnchorPane>
+               </children>
+            </Pane>
+         </center>
+         <left>
+            <VBox alignment="CENTER" prefHeight="400.0" prefWidth="158.0" spacing="20.0" style="-fx-border-style: solid inside;" BorderPane.alignment="CENTER">
+               <children>
+                  <JFXButton fx:id="autoInsertHistButton" alignment="CENTER" onAction="#loadAutomaticHistoryInsertion" style="-fx-border-style: solid inside;" styleClass="submenu-chosen" stylesheets="@submenu-button.css" text="Inserção Automática Histórico" textAlignment="CENTER" wrapText="true">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </JFXButton>
+                  <JFXButton fx:id="manualInsertHistButton" alignment="CENTER" onAction="#loadManualCourseInsertion" style="-fx-border-style: solid inside;" styleClass="submenu-not-chosen" stylesheets="@submenu-button.css" text="Inserção Manual Histórico" textAlignment="CENTER" wrapText="true">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </JFXButton>
+                  <JFXButton fx:id="manualInsertCertButton" alignment="CENTER" onAction="#loadManualCertificateInsertion" style="-fx-border-style: solid inside;" styleClass="submenu-not-chosen" stylesheets="@submenu-button.css" text="Inserção Manual Certificado" textAlignment="CENTER" wrapText="true">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </JFXButton>
+               </children>
+            </VBox>
+         </left>
+      </BorderPane>
+   </children>
+</AnchorPane>
